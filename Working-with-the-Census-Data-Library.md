@@ -13,3 +13,7 @@ https://demographics.coopercenter.org/guide-to-publicly-available-demographic-da
 # Overview of Block Groups here
 
 http://proximityone.com/blockgroups.htm
+
+# ACS explainer on block group level data
+
+https://www.census.gov/data/developers/data-sets/acs-5year.html
