@@ -17,3 +17,8 @@ http://proximityone.com/blockgroups.htm
 # ACS explainer on block group level data
 
 https://www.census.gov/data/developers/data-sets/acs-5year.html
+
+# ACS list of tables: detailed tables go down to block group
+
+https://www.census.gov/acs/www/data/data-tables-and-tools/american-factfinder/
+
